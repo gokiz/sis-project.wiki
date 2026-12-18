@@ -1,0 +1,5 @@
+- Linker errors in CI: test_validation did not link libpqxx. Fixed in CMakeLists.txt.
+- "double free detected" in CI: the runner image did not match the project setup. Fixed by using ubuntu-22.04 and C++17.
+- Password authentication failed in CI: the code reads POSTGRES_* variables but the workflow set DB_*. Fixed in ci.yml.
+- docker build failed: the Dockerfile was empty and its copy was misspelled. Recreated it.
+- Could not resolve sis-postgres on the host: the name only works inside the Docker network. Use DB_HOST=localhost.
