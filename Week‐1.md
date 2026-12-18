@@ -1,0 +1,4 @@
+- Created the repository, branch protection rules, issues and the project board.
+- Set up the project folder structure and script skeletons.
+- Added the first Dockerfile and .env.example.
+- Implemented the stop, reset, status and push lifecycle scripts.
