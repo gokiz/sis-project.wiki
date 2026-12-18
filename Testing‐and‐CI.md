@@ -1,0 +1,2 @@
+Three CTest suites: validation unit tests, CRUD integration tests (real PostgreSQL) and CLI parser tests.
+The GitHub Actions workflow runs ShellCheck, builds the project and runs CTest against a PostgreSQL service container on every pull request.
