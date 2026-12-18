@@ -1,0 +1,3 @@
+- Connected the C++ application to PostgreSQL with libpqxx and created the schema.
+- Implemented StudentRepository (create, read, update, delete) using transactions.
+- Built the interactive CLI menu.
