@@ -1,0 +1,3 @@
+- Added input validation and the unit and integration tests.
+- Configured the GitHub Actions workflow and wrote the first documentation.
+- Fixed a C++ standard mismatch with libpqxx in CI.
