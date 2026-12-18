@@ -1,0 +1,6 @@
+- Added CLI argument validation and the Logger class.
+- Fixed the empty Dockerfile and published the image to Docker Hub.
+- Added the add, list, update and delete commands and the ./sis wrapper.
+- start.sh now runs the app container; stop.sh removes containers and network.
+- Switched to postgres:latest, added exit traps, completed the documentation.
+- Tagged v1.0.
