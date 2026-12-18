@@ -1,0 +1,4 @@
+- start.sh creates the network and volume, starts PostgreSQL, waits with pg_isready, builds the app image and starts sis-app. It can be run repeatedly.
+- stop.sh removes both containers and the network; the volume is kept.
+- reset.sh also removes the volume.
+- push.sh builds and pushes the image to Docker Hub (gokcenyeliz/sis-project-app).
